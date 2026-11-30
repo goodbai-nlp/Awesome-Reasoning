@@ -92,6 +92,7 @@ Implicit, latent, soft, or hidden reasoning that replaces long explicit chain-of
 | Year | Title | Venue | Paper | Code/Data | Tags | Note |
 | ---- | ----- | ----- | :---: | :-------: | ---- | ---- |
 | 2026 | SwiReasoning: Switch-Thinking in Latent and Explicit for Pareto-Superior Reasoning LLMs | ICLR 2026 | [📄](https://openreview.net/forum?id=t33kMzEAg8) | [📦](https://github.com/sdc17/SwiReasoning) | `method`, `hidden-state`, `autoregressive`, `routing` | Training-free switching between explicit CoT and latent reasoning to curb overthinking. |
+| 2025 | Interleaved Reasoning for Large Language Models via Reinforcement Learning | NeurIPS 2025 MTI-LLM | [📄](https://arxiv.org/abs/2505.19640) | — | `method`, `rl`, `efficient-reasoning`, `interleaved` | Pure-RL training (PPO, GRPO, REINFORCE++) with intermediate-answer rewards interleaves thinking and answering, cutting reasoning length by 37% and TTFT by over 80% without explicit length penalties. |
 
 [Back](#bookmarks)
 
