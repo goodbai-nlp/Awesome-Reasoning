@@ -40,6 +40,7 @@ Papers about reasoning with non-text or mixed-modality inputs and outputs. This 
 
 | Year | Title | Venue | Paper | Code/Data | Tags | Note |
 | ---- | ----- | ----- | :---: | :-------: | ---- | ---- |
+| 2026 | LensVLM: Selective Context Expansion for Compressed Visual Representation of Text | NeurIPS 2026 | [📄](https://arxiv.org/abs/2605.07019) | [📦](https://github.com/apple-aiml-research/ml-lensvlm) | `method`, `training` | Scans resolution-compressed rendered text images and selectively expands relevant pages via learned tools (SFT + DAPO on Qwen3.5-9B-Base). |
 
 [Back](#bookmarks)
 
