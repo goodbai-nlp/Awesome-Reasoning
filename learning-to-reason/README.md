@@ -31,6 +31,7 @@ Papers about training, post-training, and self-improvement methods that improve 
 
 | Year | Title | Venue | Paper | Code/Data | Tags | Note |
 | ---- | ----- | ----- | :---: | :-------: | ---- | ---- |
+| 2026 | Tail-Likelihood Reinforcement Learning (TailRL) | arXiv | [📄](https://arxiv.org/abs/2609.02987) | [📦](https://github.com/Zanette-Labs/TailRL) | `method`, `training`, `rl`, `pass@k` | Drop-in GRPO/RLOO advantage that maximizes the log tail-probability of reward, targeting pass@k instead of mean reward. |
 
 [Back](#bookmarks)
 
